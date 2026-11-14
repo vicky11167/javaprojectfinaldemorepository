@@ -24,7 +24,7 @@ pipeline {
                         url: 'http://54.226.197.234:8080'
                     )
                 ],
-                contextPath: 'hotstartapp',
+                contextPath: 'app',
                 war: 'target/*.war'
             }
         }
