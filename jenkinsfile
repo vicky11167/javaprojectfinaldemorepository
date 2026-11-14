@@ -14,6 +14,18 @@ pipeline {
                 sh 'mvn clean package'
             }
         }
+       stage('Upload to S3') {
+            steps {
+                withAWS(credentials: 'aws-s3', region: 'us-east-1') {
+                    s3Upload(
+                        bucket: 'ndiuscosnoisduhfuisdcus',
+                        workingDir: 'target',
+                        includePathPattern: '*.war',
+                        path: "java-app/${BUILD_NUMBER}/"
+                    )
+                }
+            }
+        }
 
         stage('Deploy') {
             steps {
