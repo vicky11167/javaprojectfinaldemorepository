@@ -36,7 +36,7 @@ pipeline {
                         url: 'http://54.226.197.234:8080'
                     )
                 ],
-                contextPath: 'app',
+                contextPath: 'ap1p',
                 war: 'target/*.war'
             }
         }
