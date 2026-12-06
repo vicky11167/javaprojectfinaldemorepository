@@ -33,7 +33,7 @@ pipeline {
                     tomcat9(
                         credentialsId: 'tomcat',
                         path: '',
-                        url: 'http://54.226.197.234:8080'
+                        url: 'http://184.72.147.112:8080/'
                     )
                 ],
                 contextPath: 'app',
